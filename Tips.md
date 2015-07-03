@@ -1,0 +1,2 @@
+# Configuration Virtuoso
+To make the SPARUL work go to conductor (http://localhost:8890/conductor), follow "System Admin -> User accounts -> Roles" and add the user "SPARQL" to the "SPARQL_UPDATE" role.
